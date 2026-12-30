@@ -34,4 +34,4 @@ for table in tables:
     ).option(
         "sslmode", "require"
     ).load()
-    df.write.format('delta').mode("overwrite").saveAsTable(f"Master_Project.bronze.{table}")
+    df.write.format('delta').mode("overwrite").saveAsTable(f"master_project.bronze.{table}")
