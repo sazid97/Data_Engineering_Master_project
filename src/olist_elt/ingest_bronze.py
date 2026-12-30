@@ -25,7 +25,7 @@ tables = [
 for table in tables:
     df = spark.read.format("jdbc").option(
         "url", f"jdbc:postgresql://{config['db-host']}:{config['db-port']}/{config['db-name']}"
-    ).option("dbtable", table).option(
+    ).option("dbtable", f"oltp.{table}").option(
         "user", config['db-user']
     ).option(
         "password", config['db-password']
