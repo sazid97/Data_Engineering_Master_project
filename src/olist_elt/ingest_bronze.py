@@ -30,7 +30,7 @@ for table in tables:
     ).option(
         "password", config['db-password']
     ).option(
-        "driver", "org.postgresql.driver"
+        "driver", "org.postgresql.Driver"
     ).option(
         "sslmode", "require"
     ).load()
