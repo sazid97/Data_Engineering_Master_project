@@ -2,7 +2,7 @@ from databricks.sdk.runtime import dbutils
 
 
 def get_page_config(dbutls, scope):
-    keys = ["df-host", "df-port", "df-user", "df-password", "db-name"]
+    keys = ["db-host", "db-port", "db-user", "db-password", "db-name"]
     page_config = {}
     for key in keys:
         page_config[key] = dbutls.secrets.get(scope=scope, key=key)
